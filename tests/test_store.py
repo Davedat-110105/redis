@@ -1,4 +1,4 @@
-from src.redis_python.store import Store
+from redis_python.store import Store
 
 
 def test_set_then_get():

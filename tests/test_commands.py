@@ -1,8 +1,8 @@
 import pytest
 
-from src.redis_python.commands import CommandHandler
-from src.redis_python.protocols.values import Array, BulkString
-from src.redis_python.store import Store
+from redis_python.commands import CommandHandler
+from redis_python.protocols.values import Array, BulkString
+from redis_python.store import Store
 
 
 def command(*words: bytes) -> Array:

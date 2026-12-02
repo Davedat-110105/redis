@@ -1,7 +1,7 @@
 import pytest
 
-from src.redis_python.protocols.parser import RESPParser
-from src.redis_python.protocols.values import (
+from redis_python.protocols.parser import RESPParser
+from redis_python.protocols.values import (
     Array,
     BulkString,
     Integer,
